@@ -1,66 +1,74 @@
 
 <div align="center">
 
-# Hi, I'm Rangga 👋
+# RANGGA
 
-### Building ideas into software.
+### Independent Developer
 
-AI • Automation • Open Source • Software Engineering
+**Vibe Coder · AI Enthusiast · Open Source Explorer**
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=500&lines=Exploring+AI+and+Automation;Building+useful+software;Learning+something+new+every+day" />
+*Turning ideas into reality with code and AI.*
 
-</div>
-
----
-
-## About Me
-
-I'm a developer who enjoys exploring technology, building software, and experimenting with AI-powered solutions.
-
-- 🤖 Exploring AI agents and automation.
-- 💻 Building desktop applications and developer tools.
-- 🐧 Linux enthusiast.
-- 🌱 Always learning and experimenting.
-- 🔭 Currently working on AI-powered projects.
-
-## Tech Stack
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=ts,js,react,rust,go,python,tauri,nodejs,sqlite,linux,git,github,vscode&perline=7" />
-
-</div>
-
-## Featured Projects
-
-| Project | Description | Tech |
-|---|---|---|
-| [TeachFlow AI](https://github.com/ranggangga09/Teachflow-ai) | AI-powered desktop workspace for teachers | Rust, React, Tauri |
-| [BFS Manual](https://github.com/ranggangga09/bfs-manual) | Shopee automation tooling | Go |
-| [Shopee FlashBot](https://github.com/ranggangga09/Shopee-FlashBot) | Browser-based flash sale automation | TypeScript |
-
-## GitHub Analytics
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=ranggangga09&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ranggangga09&layout=compact&theme=tokyonight&hide_border=true" />
-
-<br/>
-
-<img width="70%" src="https://streak-stats.demolab.com?user=ranggangga09&theme=tokyonight&hide_border=true" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=500&lines=Building+with+AI;Experimenting+with+new+ideas;Learning+by+building;Turning+ideas+into+software" />
 
 </div>
 
 ---
 
+## `whoami`
+
+I'm an independent developer who loves experimenting with technology and turning random ideas into real-world software.
+
+I believe in learning by building, moving fast, and using AI to push creative boundaries.
+
+- 🧠 Exploring AI agents and autonomous workflows.
+- ⚡ A fan of vibe coding and AI-assisted development.
+- 🔧 Building tools, automations, and software experiments.
+- 🌐 Interested in open-source ecosystems.
+- 🚀 Always building something new.
+
+## `currently_building`
+
+### ⚙️ TechFlow AI
+
+An AI-powered autonomous development ecosystem focused on connecting intelligent agents, coordinating development tasks, and streamlining software engineering workflows.
+
+**Focus:** AI Agents · Orchestration · Automation · Developer Experience
+
+## `contributions_and_interests`
+
+- Open-source exploration and collaboration.
+- AI-powered development workflows.
+- Automation and developer tooling.
+- Cross-platform software development.
+- Experimenting with emerging technologies.
+
+## `toolkit`
+
 <div align="center">
 
-### Let's build something meaningful.
+<img src="https://skillicons.dev/icons?i=typescript,javascript,python,rust,go,react,nodejs,tauri,linux,git,github,vscode&perline=6" />
 
-[![GitHub](https://img.shields.io/badge/GitHub-ranggangga09-181717?style=for-the-badge&logo=github)](https://github.com/ranggangga09)
+</div>
 
-<img src="https://komarev.com/ghpvc/?username=ranggangga09&style=flat-square&color=8b5cf6" />
+## `github_activity`
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=ranggangga09&show_icons=true&theme=tokyonight&hide_border=true" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ranggangga09&layout=compact&theme=tokyonight&hide_border=true" />
+
+<img src="https://streak-stats.demolab.com?user=ranggangga09&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+<div align="center">
+
+**IDEAS → EXPERIMENTS → BUILD → REPEAT**
+
+*Powered by curiosity and a little bit of AI.*
 
 </div>
