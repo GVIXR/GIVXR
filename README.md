@@ -46,6 +46,11 @@ AI has become one of my favorite tools in that process. I use AI to explore poss
   "I don't need to know everything before I start. I just need to be curious enough to begin."
 </blockquote>
 
+<!--
+  SOCIAL LINKS — disabled for now.
+  To enable later, remove the opening and closing comment markers around this section.
+-->
+<!--
 ### Find me around the internet
 
 <div align="center">
@@ -70,6 +75,7 @@ AI has become one of my favorite tools in that process. I use AI to explore poss
 </a>
 
 </div>
+-->
 
 ---
 
