@@ -28,7 +28,7 @@
 
 ## $ about_me
 
-Hey, I'm **Rangga a.k.a. GVIXR** — an independent developer, Vibe Coder, and AI enthusiast.
+Hey, I'm **Rangga a.k.a. GVIXR** — a Vibe Coder and AI enthusiast.
 
 I'm curious about how things work and love turning random ideas into something real. I enjoy exploring technology, trying out new tools, and building projects through experimentation. For me, coding isn't only about writing lines of code; it's about solving problems, learning new things, and seeing an idea slowly come to life.
 
