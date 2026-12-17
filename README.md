@@ -1,18 +1,18 @@
 <!--
-  Personal profile README — github.com/ranggangga09
+  Personal profile README — github.com/GVIXR
   Replace the example social handles and certificate placeholders with your own links.
 -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,45:312e81,100:7c3aed&height=220&section=header&text=RANGGA&fontSize=58&fontColor=ffffff&fontAlignY=38&desc=Vibe%20Coder%20%7C%20AI%20Enthusiast&descAlignY=59&descSize=18&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,45:312e81,100:7c3aed&height=220&section=header&text=GVIXR&fontSize=58&fontColor=ffffff&fontAlignY=38&desc=Vibe%20Coder%20%7C%20AI%20Enthusiast&descAlignY=59&descSize=18&animation=fadeIn" width="100%" />
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=650&lines=Turning+ideas+into+software.;Building+with+AI%2C+learning+by+doing.;Experimenting+with+tools+and+technology.;Ideas+%E2%86%92+Experiments+%E2%86%92+Build." alt="Typing SVG" />
 
 <br/>
 
-<a href="https://github.com/ranggangga09">
-  <img src="https://komarev.com/ghpvc/?username=ranggangga09&style=flat-square&color=7c3aed&label=PROFILE+VIEWS" alt="Profile views" />
+<a href="https://github.com/GVIXR">
+  <img src="https://komarev.com/ghpvc/?username=GVIXR&style=flat-square&color=7c3aed&label=PROFILE+VIEWS" alt="Profile views" />
 </a>
 &nbsp;
 <img src="https://img.shields.io/badge/Status-Always%20building-7c3aed?style=flat-square" alt="Always building" />
@@ -23,7 +23,7 @@
 
 ## $ about_me
 
-Hey, I'm **Rangga** — an independent developer, Vibe Coder, and AI enthusiast.
+Hey, I'm **GVIXR** — an independent developer, Vibe Coder, and AI enthusiast.
 
 I'm curious about how things work and love turning random ideas into something real. I enjoy exploring technology, trying out new tools, and building projects through experimentation. For me, coding isn't only about writing lines of code; it's about solving problems, learning new things, and seeing an idea slowly come to life.
 
@@ -60,8 +60,8 @@ AI has become one of my favorite tools in that process. I use AI to explore poss
 <a href="https://discord.com/users/YOUR_USER_ID">
   <img src="https://img.shields.io/badge/Discord-Connect-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord — replace with your user ID" />
 </a>
-<a href="https://github.com/ranggangga09">
-  <img src="https://img.shields.io/badge/GitHub-ranggangga09-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+<a href="https://github.com/GVIXR">
+  <img src="https://img.shields.io/badge/GitHub-GVIXR-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </a>
 
 </div>
@@ -131,12 +131,12 @@ A place to showcase courses, certifications, and milestones from my learning jou
 ## $ github_activity
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ranggangga09&show_icons=true&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=8b5cf6&text_color=c9d1d9&rank_icon=github" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ranggangga09&layout=compact&hide_border=true&bg_color=0d1117&title_color=a78bfa&text_color=c9d1d9" alt="Top languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=GVIXR&show_icons=true&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=8b5cf6&text_color=c9d1d9&rank_icon=github" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GVIXR&layout=compact&hide_border=true&bg_color=0d1117&title_color=a78bfa&text_color=c9d1d9" alt="Top languages" />
 </div>
 
 <div align="center">
-  <img width="95%" src="https://streak-stats.demolab.com?user=ranggangga09&hide_border=true&background=0D1117&ring=A78BFA&fire=8B5CF6&currStreakLabel=A78BFA&sideLabels=C9D1D9&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub streak" />
+  <img width="95%" src="https://streak-stats.demolab.com?user=GVIXR&hide_border=true&background=0D1117&ring=A78BFA&fire=8B5CF6&currStreakLabel=A78BFA&sideLabels=C9D1D9&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub streak" />
 </div>
 
 ---
@@ -161,7 +161,7 @@ A place to showcase courses, certifications, and milestones from my learning jou
 
 **Made with curiosity, coffee, and a little help from AI.**
 
-<a href="https://github.com/ranggangga09">GitHub</a>
+<a href="https://github.com/GVIXR">GitHub</a>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,50:312e81,100:0f172a&height=100&section=footer" width="100%" />
 
