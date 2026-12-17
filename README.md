@@ -1,6 +1,6 @@
 <!--
-  README for github.com/ranggangga09
-  Add your real city and certificate links when you're ready.
+  Personal profile README — github.com/ranggangga09
+  Add certificate links/images in the certificates section when ready.
 -->
 
 <div align="center">
@@ -21,19 +21,25 @@
 
 ---
 
-## $ whoami
+## $ about_me
 
-Hey! I'm **Rangga** — an independent developer, Vibe Coder, and AI enthusiast from **Indonesia 🇮🇩**.
+Hey, I'm **Rangga** from **Indonesia 🇮🇩** — an independent developer, Vibe Coder, and AI enthusiast.
 
-I enjoy exploring how technology works, experimenting with new ideas, and turning those experiments into useful software. I like building with AI as a creative partner: moving from an idea to a working prototype, learning along the way, and improving through iteration.
+I'm curious about how things work and love turning random ideas into something real. I enjoy exploring technology, trying out new tools, and building projects through experimentation. For me, coding isn't only about writing lines of code; it's about solving problems, learning new things, and seeing an idea slowly come to life.
 
-- 🧠 Exploring AI agents, autonomous workflows, and AI-assisted development.
-- 🛠️ Building tools, automations, and software experiments.
-- 🌱 Learning by building and contributing to the open-source ecosystem.
-- 🌏 Interested in developer tools and cross-platform experiences.
-- ⚡ Motto: **Stay curious. Keep experimenting. Ship something.**
+AI has become one of my favorite tools in that process. I use AI to explore possibilities, speed up development, and challenge the way I approach problems — while still learning the fundamentals behind what I build.
 
-> Currently based in Indonesia. *(Add your city or hometown here if you'd like to share it.)*
+**A few things about me:**
+
+- 🧠 Fascinated by AI, intelligent agents, and autonomous workflows.
+- 💻 I enjoy vibe coding and experimenting with AI-assisted development.
+- 🧪 I learn best by building, breaking things, and trying again.
+- 🌐 Interested in open source, developer tools, and cross-platform software.
+- 🚀 Always curious about what I can create next.
+
+<blockquote>
+  "I don't need to know everything before I start. I just need to be curious enough to begin."
+</blockquote>
 
 ## $ currently_building
 
@@ -77,9 +83,9 @@ An AI-powered development ecosystem exploring how intelligent agents can collabo
 
 ## $ certificates_and_learning
 
-A place to document courses, certifications, and milestones along the way.
+A place to showcase courses, certifications, and milestones from my learning journey.
 
-<!-- Add a certificate by replacing the example values below.
+<!-- Add certificates here. Replace the placeholders with your real certificate URL and image.
 <a href="CERTIFICATE_URL">
   <img src="CERTIFICATE_IMAGE_URL" width="280" alt="Certificate name" />
 </a>
@@ -87,9 +93,9 @@ A place to document courses, certifications, and milestones along the way.
 
 <div align="center">
 
-**Currently building knowledge, one experiment at a time.** 📚
+**Learning never stops.** 📚
 
-<sub>Certificates will be added here as I earn and verify them.</sub>
+<sub>New certificates and learning milestones will appear here.</sub>
 
 </div>
 
