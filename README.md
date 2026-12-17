@@ -5,7 +5,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,45:312e81,100:7c3aed&height=220&section=header&text=GVIXR&fontSize=62&fontColor=ffffff&fontAlignY=30&desc=a.k.a.%0ARangga&descAlign=50&descAlignY=55&descSize=22&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,45:312e81,100:7c3aed&height=220&section=header&text=Rangga&fontSize=62&fontColor=ffffff&fontAlignY=30&desc=a.k.a.%20GVIXR&descAlign=50&descAlignY=55&descSize=22&animation=fadeIn" width="100%" />
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=650&lines=Turning+ideas+into+software.;Building+with+AI%2C+learning+by+doing.;Experimenting+with+tools+and+technology.;Ideas+%E2%86%92+Experiments+%E2%86%92+Build." alt="Typing SVG" />
 
@@ -23,7 +23,7 @@
 
 ## $ about_me
 
-Hey, I'm **GVIXR a.k.a. Rangga** — an independent developer, Vibe Coder, and AI enthusiast.
+Hey, I'm **Rangga a.k.a. GVIXR** — an independent developer, Vibe Coder, and AI enthusiast.
 
 I'm curious about how things work and love turning random ideas into something real. I enjoy exploring technology, trying out new tools, and building projects through experimentation. For me, coding isn't only about writing lines of code; it's about solving problems, learning new things, and seeing an idea slowly come to life.
 
