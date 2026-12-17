@@ -5,7 +5,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,45:312e81,100:7c3aed&height=220&section=header&text=GVIXR%20a.k.a.%20Rangga&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Vibe%20Coder%20%7C%20AI%20Enthusiast&descAlignY=59&descSize=18&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,45:312e81,100:7c3aed&height=220&section=header&text=GVIXR&fontSize=62&fontColor=ffffff&fontAlignY=32&desc=a.k.a.%20rangga&descAlignY=52&descSize=22&animation=fadeIn" width="100%" />
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=650&lines=Turning+ideas+into+software.;Building+with+AI%2C+learning+by+doing.;Experimenting+with+tools+and+technology.;Ideas+%E2%86%92+Experiments+%E2%86%92+Build." alt="Typing SVG" />
 
