@@ -1,65 +1,122 @@
+<!--
+  README for github.com/ranggangga09
+  Add your real city and certificate links when you're ready.
+-->
 
 <div align="center">
 
-# RANGGA
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,45:312e81,100:7c3aed&height=220&section=header&text=RANGGA&fontSize=58&fontColor=ffffff&fontAlignY=38&desc=Vibe%20Coder%20%7C%20AI%20Enthusiast&descAlignY=59&descSize=18&animation=fadeIn" width="100%" />
 
-### Independent Developer
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=650&lines=Turning+ideas+into+software.;Building+with+AI%2C+learning+by+doing.;Experimenting+with+tools+and+technology.;Ideas+%E2%86%92+Experiments+%E2%86%92+Build." alt="Typing SVG" />
 
-**Vibe Coder · AI Enthusiast · Open Source Explorer**
+<br/>
 
-*Turning ideas into reality with code and AI.*
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=500&lines=Building+with+AI;Experimenting+with+new+ideas;Learning+by+building;Turning+ideas+into+software" />
+<a href="https://github.com/ranggangga09">
+  <img src="https://komarev.com/ghpvc/?username=ranggangga09&style=flat-square&color=7c3aed&label=PROFILE+VIEWS" alt="Profile views" />
+</a>
+&nbsp;
+<img src="https://img.shields.io/badge/Status-Always%20building-7c3aed?style=flat-square" alt="Always building" />
 
 </div>
 
 ---
 
-## `whoami`
+## $ whoami
 
-I'm an independent developer who loves experimenting with technology and turning random ideas into real-world software.
+Hey! I'm **Rangga** — an independent developer, Vibe Coder, and AI enthusiast from **Indonesia 🇮🇩**.
 
-I believe in learning by building, moving fast, and using AI to push creative boundaries.
+I enjoy exploring how technology works, experimenting with new ideas, and turning those experiments into useful software. I like building with AI as a creative partner: moving from an idea to a working prototype, learning along the way, and improving through iteration.
 
-- 🧠 Exploring AI agents and autonomous workflows.
-- ⚡ A fan of vibe coding and AI-assisted development.
-- 🔧 Building tools, automations, and software experiments.
-- 🌐 Interested in open-source ecosystems.
-- 🚀 Always building something new.
+- 🧠 Exploring AI agents, autonomous workflows, and AI-assisted development.
+- 🛠️ Building tools, automations, and software experiments.
+- 🌱 Learning by building and contributing to the open-source ecosystem.
+- 🌏 Interested in developer tools and cross-platform experiences.
+- ⚡ Motto: **Stay curious. Keep experimenting. Ship something.**
 
-## `currently_building`
+> Currently based in Indonesia. *(Add your city or hometown here if you'd like to share it.)*
 
-### ⚙️ TechFlow AI
+## $ currently_building
 
-An AI-powered autonomous development ecosystem focused on connecting intelligent agents, coordinating development tasks, and streamlining software engineering workflows.
+<div align="center">
+  <img src="https://img.shields.io/badge/PROJECT-TECHFLOW%20AI-7c3aed?style=for-the-badge&logo=github&logoColor=white" alt="TechFlow AI" />
+</div>
 
-**Focus:** AI Agents · Orchestration · Automation · Developer Experience
+### TechFlow AI
 
-## `contributions_and_interests`
+An AI-powered development ecosystem exploring how intelligent agents can collaborate, coordinate tasks, and help streamline software development workflows.
 
-- Open-source exploration and collaboration.
-- AI-powered development workflows.
-- Automation and developer tooling.
-- Cross-platform software development.
-- Experimenting with emerging technologies.
+**Focus areas**
 
-## `toolkit`
+<code>AI Agents</code> · <code>Orchestration</code> · <code>Automation</code> · <code>Developer Experience</code>
+
+---
+
+## $ things_i_like
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=typescript,javascript,python,rust,go,react,nodejs,tauri,linux,git,github,vscode&perline=6" />
+| 🤖 AI & Agents | ⚙️ Automation | 🌐 Open Source |
+|:---:|:---:|:---:|
+| Agent workflows | Developer tooling | Exploring projects |
+| AI-assisted coding | Workflow systems | Learning & sharing |
+| Multi-agent ideas | Small useful tools | Community-driven tech |
 
 </div>
 
-## `github_activity`
+## $ toolkit
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=typescript,javascript,python,rust,go,react,nodejs,tauri,linux,git,github,vscode&perline=6" alt="Technology icons" />
+</p>
+
+<p align="center">
+  <sub>Tools and technologies I've explored, used, or am learning — always a work in progress.</sub>
+</p>
+
+---
+
+## $ certificates_and_learning
+
+A place to document courses, certifications, and milestones along the way.
+
+<!-- Add a certificate by replacing the example values below.
+<a href="CERTIFICATE_URL">
+  <img src="CERTIFICATE_IMAGE_URL" width="280" alt="Certificate name" />
+</a>
+-->
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=ranggangga09&show_icons=true&theme=tokyonight&hide_border=true" />
+**Currently building knowledge, one experiment at a time.** 📚
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ranggangga09&layout=compact&theme=tokyonight&hide_border=true" />
+<sub>Certificates will be added here as I earn and verify them.</sub>
 
-<img src="https://streak-stats.demolab.com?user=ranggangga09&theme=tokyonight&hide_border=true" />
+</div>
+
+---
+
+## $ github_activity
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ranggangga09&show_icons=true&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=8b5cf6&text_color=c9d1d9&rank_icon=github" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ranggangga09&layout=compact&hide_border=true&bg_color=0d1117&title_color=a78bfa&text_color=c9d1d9" alt="Top languages" />
+</div>
+
+<div align="center">
+  <img width="95%" src="https://streak-stats.demolab.com?user=ranggangga09&hide_border=true&background=0D1117&ring=A78BFA&fire=8B5CF6&currStreakLabel=A78BFA&sideLabels=C9D1D9&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub streak" />
+</div>
+
+---
+
+## $ a_little_break
+
+<div align="center">
+
+<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="320" alt="A developer coding at a computer" />
+
+<br/>
+
+<em>Sometimes the best ideas start with one curious question.</em>
 
 </div>
 
@@ -67,8 +124,12 @@ An AI-powered autonomous development ecosystem focused on connecting intelligent
 
 <div align="center">
 
-**IDEAS → EXPERIMENTS → BUILD → REPEAT**
+### IDEAS → EXPERIMENTS → BUILD → REPEAT
 
-*Powered by curiosity and a little bit of AI.*
+**Made with curiosity, coffee, and a little help from AI.**
+
+<a href="https://github.com/ranggangga09">GitHub</a>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,50:312e81,100:0f172a&height=100&section=footer" width="100%" />
 
 </div>
