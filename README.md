@@ -1,6 +1,6 @@
 <!--
   Personal profile README — github.com/ranggangga09
-  Add certificate links/images in the certificates section when ready.
+  Replace the example social handles and certificate placeholders with your own links.
 -->
 
 <div align="center">
@@ -40,6 +40,33 @@ AI has become one of my favorite tools in that process. I use AI to explore poss
 <blockquote>
   "I don't need to know everything before I start. I just need to be curious enough to begin."
 </blockquote>
+
+### Find me around the internet
+
+<div align="center">
+
+<a href="https://instagram.com/yourusername">
+  <img src="https://img.shields.io/badge/Instagram-yourusername-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram — replace yourusername" />
+</a>
+<a href="https://www.tiktok.com/@yourusername">
+  <img src="https://img.shields.io/badge/TikTok-@yourusername-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok — replace yourusername" />
+</a>
+<a href="https://www.linkedin.com/in/yourusername">
+  <img src="https://img.shields.io/badge/LinkedIn-Your%20Profile-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn — replace yourusername" />
+</a>
+<a href="https://youtube.com/@yourusername">
+  <img src="https://img.shields.io/badge/YouTube-Your%20Channel-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube — replace yourusername" />
+</a>
+<a href="https://discord.com/users/YOUR_USER_ID">
+  <img src="https://img.shields.io/badge/Discord-Connect-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord — replace with your user ID" />
+</a>
+<a href="https://github.com/ranggangga09">
+  <img src="https://img.shields.io/badge/GitHub-ranggangga09-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</a>
+
+</div>
+
+---
 
 ## $ currently_building
 
