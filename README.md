@@ -156,7 +156,7 @@ A place to showcase courses, certifications, and milestones from my learning jou
 
 <div align="center">
 
-<img src="https://media4.giphy.com/media/l18N39TcnbGbzNFlb8/giphy.gif" width="100%" height="180" alt="Futuristic AI coding display animation" />
+<img src="https://media.giphy.com/media/0N1SzdkFchgluTblkv/giphy.gif" width="100%" height="180" alt="Purple futuristic AI robot animation" />
 
 <p><em>Sometimes the best ideas start with one curious question.</em></p>
 
