@@ -5,7 +5,12 @@
 
 <div align="center">
 
-<img src="assets/gvixr-header.svg" width="100%" alt="Rangga a.k.a. GVIXR" />
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Arial&weight=700&size=64&duration=2200&pause=1200&color=FFFFFF&background=312E81&center=true&vCenter=true&width=1400&height=220&lines=Rangga" width="100%" alt="Animated Rangga" />
+  <br/>
+  <sub>a.k.a.</sub><br/>
+  <strong>GVIXR</strong>
+</div>
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=650&lines=Turning+ideas+into+software.;Building+with+AI%2C+learning+by+doing.;Experimenting+with+tools+and+technology.;Ideas+%E2%86%92+Experiments+%E2%86%92+Build." alt="Typing SVG" />
 
