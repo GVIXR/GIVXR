@@ -21,7 +21,7 @@
 
 ---
 
-## $ about_me
+## ✦ 01 / ABOUT ME
 
 <div>
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=13&duration=3200&pause=1200&color=A78BFA&center=false&vCenter=true&width=650&lines=Hey%2C+I'm+Rangga+a.k.a.+GVIXR+%E2%80%94+a+Vibe+Coder+and+AI+enthusiast." alt="Hey, I'm Rangga a.k.a. GVIXR — a Vibe Coder and AI enthusiast." />
@@ -78,7 +78,7 @@ AI has become one of my favorite tools in that process. I use AI to explore poss
 
 ---
 
-## $ currently_building
+## ⌘ 02 / CURRENTLY BUILDING
 
 <div align="center">
   <img src="https://img.shields.io/badge/PROJECT-TECHFLOW%20AI-7c3aed?style=for-the-badge&logo=github&logoColor=white" alt="TechFlow AI" />
@@ -94,7 +94,7 @@ An AI-powered development ecosystem exploring how intelligent agents can collabo
 
 ---
 
-## $ things_i_like
+## ◈ 03 / INTERESTS
 
 <div align="center">
 
@@ -106,7 +106,7 @@ An AI-powered development ecosystem exploring how intelligent agents can collabo
 
 </div>
 
-## $ toolkit
+## ⚙ 04 / TECH STACK
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=typescript,javascript,python,rust,go,react,nodejs,tauri,linux,git,github,vscode&perline=6" alt="Technology icons" />
@@ -118,7 +118,7 @@ An AI-powered development ecosystem exploring how intelligent agents can collabo
 
 ---
 
-## $ certifications_and_achievements
+## ✧ 05 / CERTIFICATIONS & ACHIEVEMENTS
 
 <div align="center">
 
@@ -161,7 +161,7 @@ An AI-powered development ecosystem exploring how intelligent agents can collabo
 
 ---
 
-## $ github_activity
+## ⌁ 06 / GITHUB ACTIVITY
 
 <div align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=GVIXR&show_icons=true&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=8b5cf6&text_color=c9d1d9&rank_icon=github" alt="GitHub stats" />
@@ -174,7 +174,7 @@ An AI-powered development ecosystem exploring how intelligent agents can collabo
 
 ---
 
-## $ a_little_break
+## ☾ 07 / OFF THE KEYBOARD
 
 <div align="center">
 
