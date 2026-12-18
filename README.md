@@ -156,11 +156,9 @@ A place to showcase courses, certifications, and milestones from my learning jou
 
 <div align="center">
 
-<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="320" alt="A developer coding at a computer" />
+<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="82%" alt="A developer coding at a computer" />
 
-<br/>
-
-<em>Sometimes the best ideas start with one curious question.</em>
+<p><em>Sometimes the best ideas start with one curious question.</em></p>
 
 </div>
 
@@ -168,12 +166,22 @@ A place to showcase courses, certifications, and milestones from my learning jou
 
 <div align="center">
 
-### IDEAS → EXPERIMENTS → BUILD → REPEAT
+<h2>IDEAS <code>→</code> EXPERIMENTS <code>→</code> BUILD <code>→</code> REPEAT</h2>
 
-**Made with curiosity, coffee, and a little help from AI.**
+<p><strong>Curiosity is the starting point. Building is the adventure.</strong></p>
 
-<a href="https://github.com/GVIXR">GitHub</a>
+<p>
+  <img src="https://img.shields.io/badge/BUILT_WITH-CURIOSITY-7c3aed?style=for-the-badge" alt="Built with curiosity" />
+  <img src="https://img.shields.io/badge/POWERED_BY-COFFEE-312e81?style=for-the-badge" alt="Powered by coffee" />
+  <img src="https://img.shields.io/badge/ASSISTED_BY-AI-0f172a?style=for-the-badge" alt="Assisted by AI" />
+</p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,50:312e81,100:0f172a&height=100&section=footer" width="100%" />
+<a href="https://github.com/GVIXR">
+  <img src="https://img.shields.io/badge/EXPLORE_MY_GITHUB-GVIXR-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore my GitHub" />
+</a>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,50:312e81,100:0f172a&height=120&section=footer" width="100%" />
 
 </div>
