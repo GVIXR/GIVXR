@@ -24,9 +24,9 @@
 <path d="M515 267v24m-65 0h130M930 267v24m-70 0h140" stroke="#57417d" stroke-width="8" stroke-linecap="round"/>
 <!-- code lines -->
 <g stroke-linecap="round" stroke-width="4"><path d="M366 98h80m-80 16h142m-142 16h110m-110 16h160m-160 16h92m-92 16h135m-135 16h115m-115 16h145" stroke="#38bdf8" opacity=".8"/><path d="M465 98h75m-38 32h90m-104 32h72m-60 32h85" stroke="#a78bfa" opacity=".8"/><path d="M755 88h80m-80 16h155m-155 16h125m-125 16h190m-190 16h110m-110 16h170m-170 16h140m-140 16h190" stroke="#8b5cf6" opacity=".65"/></g>
-<text x="930" y="158" text-anchor="middle" fill="#e9d5ff" font-family="monospace" font-size="42" font-weight="bold" letter-spacing="5">GVIXR<tspan fill="#a78bfa">_</tspan></text>
+<text x="930" y="158" text-anchor="middle" fill="#e9d5ff" font-family="monospace" font-size="42" font-weight="bold" letter-spacing="5">GVIXR<tspan fill="#a78bfa">_<animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/></tspan></text>
 <text x="930" y="190" text-anchor="middle" fill="#8b9acb" font-family="monospace" font-size="13" letter-spacing="4">IDEAS INTO SYSTEMS</text>
-<path d="M790 216q35-24 70 0t70 0t70 0t70 0" fill="none" stroke="url(#glow)" stroke-width="3" opacity=".9"/>
+<path d="M790 216q35-24 70 0t70 0t70 0t70 0" fill="none" stroke="url(#glow)" stroke-width="3" opacity=".9"><animate attributeName="opacity" values=".35;1;.35" dur="3s" repeatCount="indefinite"/><animate attributeName="stroke-width" values="2;4;2" dur="3s" repeatCount="indefinite"/></path>
 <!-- desk -->
 <path d="M180 302h1050l-35 25H205z" fill="#17102d" stroke="#6541a0" stroke-width="2"/><path d="M215 327h20v33h-20m970-33h20v33h-20" fill="#100d22"/>
 <!-- chair silhouette, empty -->
@@ -37,6 +37,6 @@
 <!-- sleeping cat -->
 <path d="M1050 296q-18-32 7-42l20 17 17-17q29 0 38 26q38 24-4 30h-65q-30-1-13-14z" fill="#21163d" stroke="#a78bfa" stroke-width="2"/><path d="M1067 284q8 7 16 0m20 0q8 7 16 0" fill="none" stroke="#c4b5fd" stroke-width="2"/>
 <!-- ambient lights -->
-<rect x="275" y="260" width="18" height="48" rx="8" fill="#8b5cf6" opacity=".8"/><rect x="275" y="260" width="18" height="48" rx="8" fill="#a78bfa" opacity=".35" filter="url(#soft)"/>
+<rect x="275" y="260" width="18" height="48" rx="8" fill="#8b5cf6" opacity=".8"><animate attributeName="opacity" values=".45;1;.45" dur="2.4s" repeatCount="indefinite"/></rect><rect x="275" y="260" width="18" height="48" rx="8" fill="#a78bfa" opacity=".35" filter="url(#soft)"/>
 <text x="700" y="347" text-anchor="middle" fill="#a78bfa" font-family="monospace" font-size="12" letter-spacing="5" opacity=".8">PURPLE AFTER HOURS • BUILD • EXPERIMENT • REPEAT</text>
 </svg>
