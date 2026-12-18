@@ -156,7 +156,7 @@ A place to showcase courses, certifications, and milestones from my learning jou
 
 <div align="center">
 
-<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="100%" height="180" alt="A developer coding at a computer" />
+<img src="https://media1.tenor.com/m/RPnBzFqYJ9EAAAAd/cursor-software-engineer.gif" width="100%" height="180" alt="A developer vibe coding at a computer" />
 
 <p><em>Sometimes the best ideas start with one curious question.</em></p>
 
