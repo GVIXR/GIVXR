@@ -30,6 +30,10 @@
 
 Hey, I'm **Rangga a.k.a. GVIXR** — a Vibe Coder and AI enthusiast.
 
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=2600&pause=850&color=A78BFA&center=true&vCenter=true&width=680&lines=Vibe+Coder;AI+%26+Agent+Enthusiast;Turning+ideas+into+real+projects;Build.+Experiment.+Repeat." alt="Animated About Me text" />
+</div>
+
 I'm curious about how things work and love turning random ideas into something real. I enjoy exploring technology, trying out new tools, and building projects through experimentation. For me, coding isn't only about writing lines of code; it's about solving problems, learning new things, and seeing an idea slowly come to life.
 
 AI has become one of my favorite tools in that process. I use AI to explore possibilities, speed up development, and challenge the way I approach problems — while still learning the fundamentals behind what I build.
