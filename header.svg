@@ -17,7 +17,7 @@
       <stop offset="1" stop-color="#0f172a" stop-opacity=".2"/>
     </linearGradient>
     <clipPath id="bannerClip">
-      <path d="M0 0 H1200 V204 C1080 220 1010 211 900 220 C760 232 650 211 520 221 C390 232 260 211 150 220 C85 225 35 219 0 211 Z"/>
+      <path d="M0 34 C170 -8 270 24 420 12 C590 -2 700 28 850 12 C1010 -4 1100 12 1200 30 V204 C1080 220 1010 211 900 220 C760 232 650 211 520 221 C390 232 260 211 150 220 C85 225 35 219 0 211 Z"/>
     </clipPath>
     <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
       <feGaussianBlur stdDeviation="3" result="blur"/>
