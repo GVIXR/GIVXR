@@ -28,7 +28,7 @@
 
 ## $ about_me
 
-<div align="center">
+<div align="left">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=1200&color=A78BFA&center=true&vCenter=true&width=780&lines=Hey%2C+I'm+Rangga+a.k.a.+GVIXR+%E2%80%94+a+Vibe+Coder+and+AI+enthusiast." alt="Hey, I'm Rangga a.k.a. GVIXR — a Vibe Coder and AI enthusiast." />
 </div>
 
