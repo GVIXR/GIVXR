@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="360" viewBox="0 0 1400 360">
+<defs>
+  <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#080817"/><stop offset=".52" stop-color="#17102f"/><stop offset="1" stop-color="#090b1c"/></linearGradient>
+  <linearGradient id="screen" x2="0" y2="1"><stop stop-color="#11152e"/><stop offset="1" stop-color="#080b19"/></linearGradient>
+  <linearGradient id="glow" x2="1"><stop stop-color="#7c3aed"/><stop offset=".5" stop-color="#a855f7"/><stop offset="1" stop-color="#38bdf8"/></linearGradient>
+  <radialGradient id="aura"><stop stop-color="#7c3aed" stop-opacity=".42"/><stop offset="1" stop-color="#7c3aed" stop-opacity="0"/></radialGradient>
+  <filter id="blur"><feGaussianBlur stdDeviation="22"/></filter>
+  <filter id="soft"><feGaussianBlur stdDeviation="5"/></filter>
+</defs>
+<rect width="1400" height="360" fill="url(#bg)"/>
+<ellipse cx="700" cy="350" rx="570" ry="190" fill="url(#aura)" filter="url(#blur)"/>
+<!-- night skyline -->
+<g fill="#171638" opacity=".8"><path d="M0 170h65v-48h28v48h42V90h50v80h38v-60h34v60h52v-95h46v95h60v-55h38v55h80v-80h42v80h65v-42h45v42h80v-72h40v72h55v-95h45v95h70v-55h45v55h65v-110h50v110h65v-65h35v65h62v190H0z"/></g>
+<g fill="#a78bfa" opacity=".55"><path d="M75 140h5v5h-5zm45-28h5v5h-5zm130 18h5v5h-5zm95-40h5v5h-5zm120 45h5v5h-5zm160-57h5v5h-5zm125 72h5v5h-5zm140-48h5v5h-5zm110 32h5v5h-5zm120-60h5v5h-5zm100 90h5v5h-5z"/></g>
+<circle cx="1190" cy="58" r="27" fill="#c4b5fd" opacity=".85"/><circle cx="1190" cy="58" r="40" fill="#a78bfa" opacity=".14" filter="url(#soft)"/>
+<!-- shelf and plant -->
+<path d="M40 65h190" stroke="#6843a3" stroke-width="5"/><path d="M64 64q-28-30-8-48q8 25 20 32q-8-28 10-42q0 34 12 47q10-24 27-29q-6 29-27 45" fill="#4c2d83"/>
+<path d="M1300 60h70" stroke="#6843a3" stroke-width="5"/>
+<!-- monitors -->
+<rect x="330" y="62" width="370" height="205" rx="12" fill="#090b18" stroke="#8b5cf6" stroke-width="3"/>
+<rect x="342" y="74" width="346" height="178" rx="5" fill="url(#screen)"/>
+<rect x="720" y="42" width="420" height="225" rx="13" fill="#090b18" stroke="#a855f7" stroke-width="3"/>
+<rect x="733" y="55" width="394" height="198" rx="6" fill="url(#screen)"/>
+<path d="M515 267v24m-65 0h130M930 267v24m-70 0h140" stroke="#57417d" stroke-width="8" stroke-linecap="round"/>
+<!-- code lines -->
+<g stroke-linecap="round" stroke-width="4"><path d="M366 98h80m-80 16h142m-142 16h110m-110 16h160m-160 16h92m-92 16h135m-135 16h115m-115 16h145" stroke="#38bdf8" opacity=".8"/><path d="M465 98h75m-38 32h90m-104 32h72m-60 32h85" stroke="#a78bfa" opacity=".8"/><path d="M755 88h80m-80 16h155m-155 16h125m-125 16h190m-190 16h110m-110 16h170m-170 16h140m-140 16h190" stroke="#8b5cf6" opacity=".65"/></g>
+<text x="930" y="158" text-anchor="middle" fill="#e9d5ff" font-family="monospace" font-size="42" font-weight="bold" letter-spacing="5">GVIXR<tspan fill="#a78bfa">_</tspan></text>
+<text x="930" y="190" text-anchor="middle" fill="#8b9acb" font-family="monospace" font-size="13" letter-spacing="4">IDEAS INTO SYSTEMS</text>
+<path d="M790 216q35-24 70 0t70 0t70 0t70 0" fill="none" stroke="url(#glow)" stroke-width="3" opacity=".9"/>
+<!-- desk -->
+<path d="M180 302h1050l-35 25H205z" fill="#17102d" stroke="#6541a0" stroke-width="2"/><path d="M215 327h20v33h-20m970-33h20v33h-20" fill="#100d22"/>
+<!-- chair silhouette, empty -->
+<path d="M95 225q0-55 52-55h78q44 0 52 55l18 102H78z" fill="#090a18" stroke="#56358b" stroke-width="3"/>
+<path d="M160 253l27-18 27 18-27 18z" fill="none" stroke="#8b5cf6" stroke-width="3" opacity=".55"/>
+<!-- mug -->
+<path d="M1180 267h55v43h-55z" rx="6" fill="#17112c" stroke="#a78bfa" stroke-width="2"/><path d="M1235 276q30-3 20 20q-6 12-20 8" fill="none" stroke="#a78bfa" stroke-width="5"/><text x="1208" y="295" text-anchor="middle" fill="#c4b5fd" font-family="monospace" font-size="15">&lt;/&gt;</text>
+<!-- sleeping cat -->
+<path d="M1050 296q-18-32 7-42l20 17 17-17q29 0 38 26q38 24-4 30h-65q-30-1-13-14z" fill="#21163d" stroke="#a78bfa" stroke-width="2"/><path d="M1067 284q8 7 16 0m20 0q8 7 16 0" fill="none" stroke="#c4b5fd" stroke-width="2"/>
+<!-- ambient lights -->
+<rect x="275" y="260" width="18" height="48" rx="8" fill="#8b5cf6" opacity=".8"/><rect x="275" y="260" width="18" height="48" rx="8" fill="#a78bfa" opacity=".35" filter="url(#soft)"/>
+<text x="700" y="347" text-anchor="middle" fill="#a78bfa" font-family="monospace" font-size="12" letter-spacing="5" opacity=".8">PURPLE AFTER HOURS • BUILD • EXPERIMENT • REPEAT</text>
+</svg>
