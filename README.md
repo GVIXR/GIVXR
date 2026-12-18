@@ -118,22 +118,45 @@ An AI-powered development ecosystem exploring how intelligent agents can collabo
 
 ---
 
-## $ certificates_and_learning
-
-A place to showcase courses, certifications, and milestones from my learning journey.
-
-<!-- Add certificates here. Replace the placeholders with your real certificate URL and image.
-<a href="CERTIFICATE_URL">
-  <img src="CERTIFICATE_IMAGE_URL" width="280" alt="Certificate name" />
-</a>
--->
+## $ certifications_and_achievements
 
 <div align="center">
 
-**Learning never stops.** 📚
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <img src="https://img.shields.io/badge/AWS_Academy-Cloud_Architecting-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS Academy Cloud Architecting" />
+      <br/><br/>
+      <strong>AWS Academy Graduate</strong>
+      <br/>
+      <sub>Cloud Architecting Training</sub>
+      <br/><br/>
+      <img src="https://img.shields.io/badge/FOCUS-Cloud_Computing-7c3aed?style=flat-square" alt="Cloud Computing" />
+      <br/><br/>
+      <sub>Training badge in cloud architecture fundamentals and AWS cloud concepts.</sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <img src="https://img.shields.io/badge/AI_Ready_ASEAN-AI_Learning-3157C8?style=for-the-badge&logo=google&logoColor=white" alt="AI Ready ASEAN" />
+      <br/><br/>
+      <strong>AI Ready ASEAN</strong>
+      <br/>
+      <sub>Certificate of Completion · 12-hour program</sub>
+      <br/><br/>
+      <img src="https://img.shields.io/badge/15_MODULES-COMPLETED-7c3aed?style=flat-square" alt="15 modules completed" />
+      <br/><br/>
+      <sub>Completed all 15 AI learning modules for Youth · August 25, 2026.</sub>
+      <br/>
+      <sub>Supported by ASEAN Foundation and Google.org.</sub>
+      <br/><br/>
+      <a href="https://www.aiclassasean.org/">AI Class ASEAN</a>
+    </td>
+  </tr>
+</table>
 
-<sub>New certificates and learning milestones will appear here.</sub>
+</div>
 
+<div align="center">
+  <sub>Always learning. Always building. 💜</sub>
 </div>
 
 ---
