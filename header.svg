@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="240" viewBox="0 0 1200 240" role="img" aria-labelledby="title desc">
+  <title id="title">Rangga a.k.a. GVIXR</title>
+  <desc id="desc">Three centered lines over an animated purple and blue wave banner.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7c3aed"/>
+      <stop offset=".5" stop-color="#312e81"/>
+      <stop offset="1" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="waveA" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a78bfa" stop-opacity=".65"/>
+      <stop offset="1" stop-color="#7c3aed" stop-opacity=".08"/>
+    </linearGradient>
+    <linearGradient id="waveB" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6366f1" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#0f172a" stop-opacity=".2"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1200" height="240" fill="url(#bg)"/>
+  <g fill="#fff" text-anchor="middle" font-family="Inter,Segoe UI,Arial,sans-serif" font-weight="700" filter="url(#glow)">
+    <text x="600" y="76" font-size="43" letter-spacing="1.5">Rangga</text>
+    <text x="600" y="122" font-size="25" font-weight="500" letter-spacing="2">a.k.a.</text>
+    <text x="600" y="168" font-size="43" letter-spacing="2">GVIXR</text>
+  </g>
+  <g opacity=".9">
+    <path fill="url(#waveA)">
+      <animate attributeName="d" dur="9s" repeatCount="indefinite"
+        values="M0 202 C150 180 260 222 410 201 S690 181 840 202 S1080 222 1200 196 L1200 240 L0 240 Z;
+                M0 196 C150 218 260 178 410 198 S690 222 840 198 S1080 178 1200 204 L1200 240 L0 240 Z;
+                M0 202 C150 180 260 222 410 201 S690 181 840 202 S1080 222 1200 196 L1200 240 L0 240 Z"/>
+    </path>
+    <path fill="url(#waveB)">
+      <animate attributeName="d" dur="12s" repeatCount="indefinite"
+        values="M0 216 C170 194 290 231 450 213 S740 195 900 216 S1080 230 1200 211 L1200 240 L0 240 Z;
+                M0 210 C170 231 290 195 450 215 S740 232 900 210 S1080 194 1200 217 L1200 240 L0 240 Z;
+                M0 216 C170 194 290 231 450 213 S740 195 900 216 S1080 230 1200 211 L1200 240 L0 240 Z"/>
+    </path>
+  </g>
+</svg>
