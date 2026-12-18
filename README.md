@@ -156,7 +156,7 @@ A place to showcase courses, certifications, and milestones from my learning jou
 
 <div align="center">
 
-<img src="assets/gvixr-purple-workspace.svg" width="100%" height="180" alt="GVIXR purple neon digital workspace" />
+<img src="./gvixr-purple-workspace.gif" width="100%" height="180" alt="Animated GVIXR purple neon digital workspace" />
 
 <p><em>Sometimes the best ideas start with one curious question.</em></p>
 
